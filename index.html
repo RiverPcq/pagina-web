@@ -1,0 +1,39 @@
+HTML
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise API Gateway - Panel de Control</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <div class="gateway-container">
+        <header class="gateway-header">
+            <h1>API Gateway Router <span>V5.0</span></h1>
+            <p>Infraestructura de Servidores y Balanceo de Carga en Producción</p>
+        </header>
+
+        <main class="gateway-info">
+            <div class="card-server">
+                <h3>🖥️ Arquitectura Actual del Clúster</h3>
+                <p><strong>Servidor Web Principal:</strong> Nginx Reverse Proxy</p>
+                <p><strong>Capacidad de Procesamiento de la Infraestructura:</strong> 1000 Peticiones/segundo (RPS)</p>
+                <p class="nota-tecnica">Nota: El motor de JavaScript analizará las variables de red entrantes para autorizar el enrutamiento hacia los servidores internos de la empresa.</p>
+            </div>
+        </main>
+        <section class="action-zone">
+            <button class="btn-gateway" onclick="procesarPeticionRed()">
+                ⚡ Simular Petición HTTP Entrante
+            </button>
+        </section>
+        <footer class="gateway-footer">
+            <p>Unidad Didáctica: Programación Web / Despliegue de Servidores — 5to Semestre</p>
+        </footer>
+    </div>
+
+<!--CONEXION JAVA SCRIPT-->> 
+    <script src="js/app.js"></script>
+</body>
+</html>
